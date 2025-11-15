@@ -1,0 +1,7 @@
+[
+  { "id": "S001", "name": "Timo", "scores": [80, 90, 70] },
+  { "id": "S002", "name": "Marley", "scores": [70, 75, 77] },
+  { "id": "S003", "name": "Nguna", "scores": [84, 59, 92] },
+  { "id": "S004", "name": "Bravo", "scores": [67, 90, 60] },
+  { "id": "S005", "name": "Mungai", "scores": [73, 88, 87] }
+]
